@@ -1,6 +1,6 @@
 # Problem Index
 
-All **1080** solved problems, ordered by number. The solution column links to the folder; the title links to LeetCode.
+All **1081** solved problems, ordered by number. The solution column links to the folder; the title links to LeetCode.
 
 | # | Problem | Difficulty | Solutions |
 | ---: | :--- | :--- | :--- |
@@ -1076,6 +1076,7 @@ All **1080** solved problems, ordered by number. The solution column links to th
 | 3838 | [Weighted Word Mapping](https://leetcode.com/problems/weighted-word-mapping/) | Easy | [<img src="../icons/cpp.png" width="16" height="16" alt="C++" title="C++"> <img src="../icons/java.png" width="16" height="16" alt="Java" title="Java">](../3751-4000/3838.%20Weighted%20Word%20Mapping) |
 | 3839 | [Number of Prefix Connected Groups](https://leetcode.com/problems/number-of-prefix-connected-groups/) | Medium | [<img src="../icons/java.png" width="16" height="16" alt="Java" title="Java">](../3751-4000/3839.%20Number%20of%20Prefix%20Connected%20Groups) |
 | 3840 | [House Robber V](https://leetcode.com/problems/house-robber-v/) | Medium | [<img src="../icons/java.png" width="16" height="16" alt="Java" title="Java">](../3751-4000/3840.%20House%20Robber%20V) |
+| 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Easy | [<img src="../icons/cpp.png" width="16" height="16" alt="C++" title="C++">](../3751-4000/3884.%20First%20Matching%20Character%20From%20Both%20Ends) |
 | 3963 | [Create Grid With Exactly One Path](https://leetcode.com/problems/create-grid-with-exactly-one-path/) | Easy | [<img src="../icons/cpp.png" width="16" height="16" alt="C++" title="C++">](../3751-4000/3963.%20Create%20Grid%20With%20Exactly%20One%20Path) |
 | 3964 | [Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | Medium | [<img src="../icons/cpp.png" width="16" height="16" alt="C++" title="C++">](../3751-4000/3964.%20Minimum%20Lights%20to%20Illuminate%20a%20Road) |
 | 3965 | [Finish Time of Tasks I](https://leetcode.com/problems/finish-time-of-tasks-i/) | Medium | [<img src="../icons/cpp.png" width="16" height="16" alt="C++" title="C++">](../3751-4000/3965.%20Finish%20Time%20of%20Tasks%20I) |

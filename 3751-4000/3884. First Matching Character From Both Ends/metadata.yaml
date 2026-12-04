@@ -1,0 +1,6 @@
+name: First Matching Character From Both Ends
+difficulty: Easy
+id: 3884
+url: https://leetcode.com/problems/first-matching-character-from-both-ends/
+tags: [string, two-pointers]
+languages: [cpp]
