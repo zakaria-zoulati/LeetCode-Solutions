@@ -1,6 +1,6 @@
 # Problem Index
 
-All **1082** solved problems, ordered by number. The solution column links to the folder; the title links to LeetCode.
+All **1083** solved problems, ordered by number. The solution column links to the folder; the title links to LeetCode.
 
 | # | Problem | Difficulty | Solutions |
 | ---: | :--- | :--- | :--- |
@@ -1056,6 +1056,7 @@ All **1082** solved problems, ordered by number. The solution column links to th
 | 3718 | [Smallest Missing Multiple of K](https://leetcode.com/problems/smallest-missing-multiple-of-k/) | Easy | [<img src="../icons/cpp.png" width="16" height="16" alt="C++" title="C++">](../3501-3750/3718.%20Smallest%20Missing%20Multiple%20of%20K) |
 | 3723 | [Maximize Sum of Squares of Digits](https://leetcode.com/problems/maximize-sum-of-squares-of-digits/) | Medium | [<img src="../icons/cpp.png" width="16" height="16" alt="C++" title="C++">](../3501-3750/3723.%20Maximize%20Sum%20of%20Squares%20of%20Digits) |
 | 3731 | [Find Missing Elements](https://leetcode.com/problems/find-missing-elements/) | Easy | [<img src="../icons/cpp.png" width="16" height="16" alt="C++" title="C++">](../3501-3750/3731.%20Find%20Missing%20Elements) |
+| 3732 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | Medium | [<img src="../icons/cpp.png" width="16" height="16" alt="C++" title="C++">](../3501-3750/3732.%20Maximum%20Product%20of%20Three%20Elements%20After%20One%20Replacement) |
 | 3740 | [Minimum Distance Between Three Equal Elements I](https://leetcode.com/problems/minimum-distance-between-three-equal-elements-i/) | Easy | [<img src="../icons/java.png" width="16" height="16" alt="Java" title="Java">](../3501-3750/3740.%20Minimum%20Distance%20Between%20Three%20Equal%20Elements%20I) |
 | 3741 | [Minimum Distance Between Three Equal Elements II](https://leetcode.com/problems/minimum-distance-between-three-equal-elements-ii/) | Medium | [<img src="../icons/cpp.png" width="16" height="16" alt="C++" title="C++">](../3501-3750/3741.%20Minimum%20Distance%20Between%20Three%20Equal%20Elements%20II) |
 | 3742 | [Maximum Path Score in a Grid](https://leetcode.com/problems/maximum-path-score-in-a-grid/) | Medium | [<img src="../icons/cpp.png" width="16" height="16" alt="C++" title="C++">](../3501-3750/3742.%20Maximum%20Path%20Score%20in%20a%20Grid) |

@@ -1,0 +1,6 @@
+name: Maximum Product of Three Elements After One Replacement
+difficulty: Medium
+id: 3732
+url: https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/
+tags: [array, math, greedy]
+languages: [cpp]
